@@ -599,7 +599,7 @@ def main():
 ║                                                                    ║
 ║  Technique: COpenControlPanel DCOM Object Abuse                    ║
 ║  Process:   DLL loads in dllhost.exe (COM Surrogate)               ║
-║  Registry:  HKCU or HKLM\\...\\Control Panel\\Cpls                   ║
+║  Registry:  HKCU or HKLM\\...\\Control Panel\\Cpls                 ║
 ║                                                                    ║
 ║  Default DLL names:                                                ║
 ║    HKCU: paboressvc.dll   (Registry: PrintAssistant)               ║
